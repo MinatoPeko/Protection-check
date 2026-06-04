@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Reports (Tránh đẩy kết quả quét lên GitHub vì lý do bảo mật)
+reports/
+*.txt
+*.html
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/

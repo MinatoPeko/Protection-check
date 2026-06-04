@@ -1,0 +1,28 @@
+
+[*] ĐỊA CHỈ IP: 
+    - canvas.phenikaa-uni.edu.vn -> 61.28.239.8
+
+[1] QUÉT CỔNG PHỔ BIẾN:
+    [+] Cổng 80: MỞ
+    [+] Cổng 443: MỞ
+
+[2] PHÂN TÍCH CHỨNG CHỈ SSL/TLS:
+    - Phiên bản TLS: TLSv1.3
+    - Nhà cấp phát: R12
+    - Ngày hết hạn: 2026-07-25 16:17:24
+    - Còn lại: 50 ngày
+
+[3] KIỂM TRA HTTP SECURITY HEADERS:
+    - Server: nginx + Phusion Passenger(R)
+    - Strict-Transport-Security     : ❌ THIẾU (HSTS - Chống SSL Stripping)
+    - Content-Security-Policy       : ❌ THIẾU (CSP - Chống XSS)
+    - X-Frame-Options               : ❌ THIẾU (Chống Clickjacking)
+    - X-Content-Type-Options        : ✅ CÓ (Chống MIME sniffing)
+    - Referrer-Policy               : ✅ CÓ (Bảo vệ quyền riêng tư Referrer)
+
+[4] KIỂM TRA XSS CƠ BẢN (REFLECTED):
+    - Không phát hiện XSS phản hồi cơ bản qua URL.
+
+[5] DÒ TÌM ĐƯỜNG DẪN NHẠY CẢM:
+    [!] TÌM THẤY: https://canvas.phenikaa-uni.edu.vn/robots.txt (200 OK)
+    [-] Bị chặn (403): https://canvas.phenikaa-uni.edu.vn/.git/config
