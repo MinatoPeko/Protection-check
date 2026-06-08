@@ -1,0 +1,52 @@
+
+[*] ĐỊA CHỈ IP: 
+    - www.facebook.com -> 163.70.159.35
+
+[1] QUÉT CỔNG PHỔ BIẾN:
+    [+] Cổng 80: MỞ
+    [+] Cổng 443: MỞ
+
+[2] PHÂN TÍCH CHỨNG CHỈ SSL/TLS:
+    - Phiên bản TLS: TLSv1.3
+    - Nhà cấp phát: DigiCert Global G2 TLS RSA SHA256 2020 CA1
+    - Còn lại: 7 ngày
+
+[3] KIỂM TRA HTTP SECURITY HEADERS:
+    - Strict-Transport-Security     : ✅
+    - Content-Security-Policy       : ✅
+    - X-Frame-Options               : ✅
+    - X-Content-Type-Options        : ✅
+    - Referrer-Policy               : ❌
+
+[3.1] NHẬN DIỆN CÔNG NGHỆ (RECONNAISSANCE):
+    - Web Server: Không rõ
+    - Công nghệ: Không rõ
+    - Hệ điều hành dự đoán: Không rõ
+
+[3.2] BẢO MẬT PHIÊN LÀM VIỆC (SESSION & IAM):
+    - Cookie: fr
+      + HttpOnly: ❌ (Nguy cơ XSS Stealing)
+      + Secure:   ✅
+      + SameSite: Không thiết lập
+    - Cookie: sb
+      + HttpOnly: ❌ (Nguy cơ XSS Stealing)
+      + Secure:   ✅
+      + SameSite: Không thiết lập
+
+[4] KIỂM TRA XSS CƠ BẢN (REFLECTED - OWASP A03):
+    - Không phát hiện XSS phản hồi cơ bản qua URL.
+
+[5] DÒ TÌM ĐƯỜNG DẪN NHẠY CẢM (OWASP A01/A05):
+    [!] TÌM THẤY: https://www.facebook.com/robots.txt (200 OK)
+    [!] TÌM THẤY: https://www.facebook.com/backup/ (200 OK)
+    [!] TÌM THẤY: https://www.facebook.com/admin/ (200 OK)
+    [!] TÌM THẤY: https://www.facebook.com/login/ (200 OK)
+    [!] TÌM THẤY: https://www.facebook.com/dev/ (200 OK)
+
+==================== TỔNG KẾT THEO CHUẨN OWASP TOP 10 ====================
+A01:2021-Broken Access Control    : Kiểm tra qua 'Dò tìm đường dẫn'
+A02:2021-Cryptographic Failures    : Kiểm tra qua 'Phân tích SSL/TLS'
+A03:2021-Injection                : Kiểm tra qua 'SQL Injection & XSS'
+A05:2021-Security Misconfiguration : Kiểm tra qua 'Security Headers & Clickjacking'
+A07:2021-Identification & Auth     : Kiểm tra qua 'Bảo mật phiên làm việc'
+=================================================================
